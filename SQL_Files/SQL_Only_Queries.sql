@@ -34,9 +34,9 @@ FROM rikishi r
 JOIN romanization rom
     ON r.rikishi_id = rom.rikishi_id
 WHERE
-    rom.naive_hepburn ILIKE '%search%'
-    OR rom.hepburn ILIKE '%search%'
-    OR rom.waapuro ILIKE '%search%'
+    rom.naive_hepburn ILIKE 'search%'
+    OR rom.hepburn ILIKE 'search%'
+    OR rom.waapuro ILIKE 'search%'
 ORDER BY r.rikishi_id;
 
 
