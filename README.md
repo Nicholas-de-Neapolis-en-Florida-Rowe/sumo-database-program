@@ -1,16 +1,16 @@
 Instructions for running the project:
 
-PREREQUISITES
+# PREREQUISITES
 
-    Download and install Java JDK 21 from:
-
+Download and install Java JDK 21 from:
+```
 https://adoptium.net/temurin/releases/?version=21
-
+```
 Make sure Java is added to your system PATH.
 
 Verify the installation by running: java -version javac -version
 
-    Download Apache Maven from: https://maven.apache.org/download.cgi
+Download Apache Maven from: `https://maven.apache.org/download.cgi`
 
 Download the binary ZIP or TAR.GZ archive.
 
@@ -22,9 +22,9 @@ Make sure the JAVA_HOME environment variable points to your JDK installation.
 
 Open a new terminal.
 
-Verify the installation by running: mvn -version
+Verify the installation by running: `mvn -version`
 
-    For the Database Setup follow the instructions provided in setup.txt to configure and populate PostgreSQL and Cassandra.
+### For the Database Setup follow the instructions provided in setup.md to configure and populate PostgreSQL and Cassandra.
 
 Parameter PostgreSQL Cassandra
 
@@ -48,14 +48,16 @@ For Linux/macOS(Bash):
 
 export POSTGRES_PASSWORD="your_password"
 
-COMPILE
+### COMPILE
 
 Open a terminal in the directory containing pom.xml and execute:
 
+```
 mvn clean compile
+```
 
-RUN
-
+### RUN
 Execute:
-
+```
 mvn exec:java "-Dexec.mainClass=Main"
+```
